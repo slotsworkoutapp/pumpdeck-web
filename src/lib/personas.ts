@@ -48,7 +48,7 @@ const fixedRows: CompareRow[] = [
 
 const followerBranch = {
   who: 'You follow a program',
-  text: 'There’s no room for it. Fitting it in means dropping something else — and hoping you don’t throw off your programming.',
+  text: 'There’s no room for it. Fitting it in means dropping something else — without messing up the rest of your plan.',
 };
 
 const wingerBranch = {
@@ -62,7 +62,7 @@ export const personas: Persona[] = [
     id: 'follower',
     label: 'I follow a program',
     detail: 'I usually know my exercises before I get to the gym.',
-    headline: 'Your program, without the friction.',
+    headline: 'Your plan, but it bends when the gym is busy.',
     recognition: 'You like knowing the plan. You just need it to bend when real life does.',
     compareBadge: 'Traditional workout apps',
     compareRows: fixedRows,

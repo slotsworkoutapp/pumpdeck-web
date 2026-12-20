@@ -19,21 +19,21 @@ const logSlots = [
       '/lifts/dips.webp',
     ],
     options: [
-      { name: 'Incline DB Press', photo: '/lifts/incline-dumbbell-press.webp' },
+      { name: 'Incline Dumbbell Press', photo: '/lifts/incline-dumbbell-press.webp' },
       { name: 'Incline Cable Fly', photo: '/lifts/incline-cable-fly.webp' },
       { name: 'Incline Barbell Press', photo: '/lifts/incline-barbell-press.webp' },
     ],
   },
   {
-    name: 'Front Delt', map: 'shoulders', count: 6, pickIndex: 1,
+    name: 'Front of Shoulders', map: 'shoulders', count: 6, pickIndex: 1,
     collage: [
       '/lifts/barbell-overhead-press.webp',
       '/lifts/seated-dumbbell-press.webp',
       '/lifts/machine-shoulder-press.webp',
     ],
     options: [
-      { name: 'Barbell OHP', photo: '/lifts/barbell-overhead-press.webp' },
-      { name: 'Seated DB Press', photo: '/lifts/seated-dumbbell-press.webp' },
+      { name: 'Barbell Overhead Press', photo: '/lifts/barbell-overhead-press.webp' },
+      { name: 'Seated Dumbbell Press', photo: '/lifts/seated-dumbbell-press.webp' },
       { name: 'Machine Press', photo: '/lifts/machine-shoulder-press.webp' },
     ],
   },
@@ -47,7 +47,7 @@ const logSlots = [
     options: [
       { name: 'Rope Pushdown', photo: '/lifts/rope-pushdown.webp' },
       { name: 'Skull Crushers', photo: '/lifts/skull-crusher.webp' },
-      { name: 'Overhead Ext.', photo: '/lifts/overhead-cable-extension.webp' },
+      { name: 'Overhead Extension', photo: '/lifts/overhead-cable-extension.webp' },
     ],
   },
 ];
@@ -57,15 +57,14 @@ const logSlots = [
   <div class="mx-auto max-w-6xl px-5 py-24 lg:py-32">
     <div class="mx-auto max-w-3xl lg:text-center">
       <h2 class="text-4xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-        Traditional training <span
-          class="align-[0.12em] text-[0.55em] font-bold tracking-wide text-slate-400"
-          >VS</span
-        > <span class="text-brand-600">Slots</span>
+        Most workout plans tell you which exercise to do.
+        <span class="text-brand-600">Slots tells you which muscle.</span>
       </h2>
       <p class="mt-4 text-base text-ink-soft sm:text-lg">
-        Every other way of training runs on exact exercises. In Slots, each
-        line of the day is a <strong>slot</strong> — it holds a muscle, and you
-        pick the exercise when you get there.
+        A normal plan says “use the chest press machine.” If it’s busy, you’re
+        stuck. Slots just says “work your chest,” and gives you a list of chest
+        exercises you like. You pick one when you get there. Each line of your
+        workout is called a <strong>slot</strong>.
       </p>
     </div>
 
@@ -81,7 +80,7 @@ const logSlots = [
           {
             personas.map((persona) => (
               <div data-when={persona.id} hidden={persona.id !== DEFAULT_PERSONA}>
-                <p class="font-bold">Monday · Push</p>
+                <p class="font-bold">Monday · Chest, shoulders &amp; arms</p>
                 {persona.compareSubtitle && (
                   <p class="mt-0.5 text-xs text-slate-400">{persona.compareSubtitle}</p>
                 )}
@@ -95,7 +94,7 @@ const logSlots = [
                           <p class="truncate text-xs font-medium text-slate-400">{r.sub}</p>
                         )}
                       </div>
-                      <span class="shrink-0 rounded-md bg-white px-2 py-1 text-xs font-bold text-slate-500 ring-1 ring-slate-200">3 × 10</span>
+                      <span class="shrink-0 rounded-md bg-white px-2 py-1 text-xs font-bold text-slate-500 ring-1 ring-slate-200">3 sets of 10</span>
                     </div>
                   ))}
                 </div>
@@ -126,7 +125,7 @@ const logSlots = [
           Slots
         </p>
         <div class="lx-demo rounded-2xl bg-white p-5 shadow-lg ring-1 ring-brand-100">
-          <p class="font-bold">Monday · Push</p>
+          <p class="font-bold">Monday · Chest, shoulders &amp; arms</p>
           <p class="mt-0.5 text-xs text-slate-400">Tap a muscle — pick today's exercise</p>
 
           <div class="mt-3 space-y-2.5">
@@ -160,7 +159,7 @@ const logSlots = [
                         <p class="lx-anchor absolute inset-0 truncate text-xs font-medium text-slate-400">{s.name} · Muscle</p>
                       </div>
                     </div>
-                    <span class="shrink-0 rounded-md bg-white px-2 py-1 text-xs font-bold text-slate-500 ring-1 ring-slate-200">3 × 10</span>
+                    <span class="shrink-0 rounded-md bg-white px-2 py-1 text-xs font-bold text-slate-500 ring-1 ring-slate-200">3 sets of 10</span>
                   </div>
                   <div class="lx-opts space-y-1 px-3">
                     {

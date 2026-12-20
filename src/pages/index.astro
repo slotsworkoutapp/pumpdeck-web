@@ -12,7 +12,7 @@ const instagram = socials.find((s) => s.name === 'Instagram')?.url;
 const faqs = [
   {
     q: 'Briefly, what does this app actually do?',
-    a: 'Slots lets you build a weekly program around muscles instead of fixed exercises. Add a muscle to a slot, then pick the exact exercise when you train — or pin one exact exercise if you’d rather.',
+    a: 'Slots is a workout plan for the gym. Instead of naming the exact exercise, it tells you which muscle to work, and you pick an exercise for it from ones you like — including ones you’ve saved from social media.',
   },
   {
     q: 'What makes Slots different from other fitness apps?',
@@ -23,8 +23,12 @@ const faqs = [
     a: 'Instead of pinning an exact exercise, you add a muscle — like Chest or Triceps — to a slot. When you train, you pick any exercise that hits it: grab whatever machine’s open, try something new, or repeat a favorite. Your program covers the muscle; the exact exercise is up to you that day.',
   },
   {
-    q: 'Can I just pin a specific exercise?',
-    a: 'Of course. A slot can hold a muscle or one exact exercise — pin your favorite lift and it stays put, or leave it open and choose when you train. It’s your call, slot by slot.',
+    q: 'Can I stick with one specific exercise?',
+    a: 'Of course. A slot can hold a muscle or one exact exercise — choose your favorite lift and it stays put, or leave it open and choose when you train. It’s your call, slot by slot.',
+  },
+  {
+    q: 'If I keep switching exercises, how do I get stronger?',
+    a: 'Pick one you like and lock it in for 8 weeks. Slots shows what you lifted last time, so you can beat it. After 8 weeks, you’re back to choosing from all your favorites.',
   },
   {
     q: 'Does the app come with exercises, or do I add them all myself?',
@@ -32,7 +36,7 @@ const faqs = [
   },
   {
     q: 'Do I have to build my own program?',
-    a: 'No. Answer a few questions and Slots builds your whole split — or set up every detail yourself. Either way, you can tweak anything later.',
+    a: 'No. Answer a few questions and Slots builds your whole week — or set up every detail yourself. Either way, you can tweak anything later.',
   },
   {
     q: 'Does Slots track my sets and progress?',
@@ -116,10 +120,10 @@ const muscleCount = muscleGroups.reduce((n, g) => n + g.muscles.length, 0);
       </h1>
 
       <p class="mt-6 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">
-        You save them on TikTok, Instagram, and YouTube — then they die in a
-        folder you never open. With Slots,
-        <span class="font-semibold text-brand-600">one swipe</span> and an
-        exercise you want to try is in your program.
+        You save workout videos on TikTok and Instagram, then never look at
+        them again. Slots puts each one
+        <span class="font-semibold text-brand-600">straight into your workout plan</span>,
+        so it's waiting for you the next time you're at the gym.
       </p>
 
       <div id="download" class="mt-8 flex scroll-mt-24 flex-col items-center gap-3">
@@ -167,14 +171,13 @@ const muscleCount = muscleGroups.reduce((n, g) => n + g.muscles.length, 0);
   <section class="mx-auto max-w-6xl px-5 py-24 lg:py-32">
     <div class="mx-auto max-w-3xl lg:text-center">
       <h2 class="text-4xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-        See the muscle you're neglecting
+        See which muscles you're skipping
       </h2>
       <p class="mt-4 text-base text-ink-soft sm:text-lg">
-        Slots counts the sets your week gives every muscle group, biggest
-        first. Open one and you see the muscles underneath it — so a thin rear
-        delt, or hamstrings getting half what your quads get, is something you
-        can look at rather than something you never find out. Adding a slot for
-        it is one tap.
+        Slots counts how much work each part of your body gets each week.
+        Tap one to see the smaller muscles inside it. If one is falling behind
+        — like your hamstrings or calves — you'll see
+        it, and one tap adds it to your plan.
       </p>
     </div>
 
@@ -256,12 +259,9 @@ const muscleCount = muscleGroups.reduce((n, g) => n + g.muscles.length, 0);
     </div>
 
     <p class="mx-auto mt-6 max-w-3xl text-sm text-ink-soft lg:text-center">
-      All {muscleCount} muscles are built in, and you can add your own — plus
-      collections for the work no single muscle describes: Mobility,
-      Plyometrics, Conditioning, Cardio and Power. This is <strong>Program
-      balance</strong>, the sets your week plans. <strong>Your Week</strong>
-      shows what you actually logged, and counts the assisting work the big
-      lifts do.
+      All {muscleCount} muscles are built in, and you can add your own. There
+      are also groups for things like stretching, jumping and cardio. In the
+      app this screen is called <strong>Program balance</strong>.
     </p>
   </section>
 
